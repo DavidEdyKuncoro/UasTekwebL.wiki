@@ -6,7 +6,11 @@ Kelas Praktikum : E
 
 Kelas Teori : C
 
-JAWABAN UJIAN TEKNOLOGI WEB LANJUT 
+###  Soal Ujian Teknologi Web Lanjut : 
+
+![image](https://user-images.githubusercontent.com/62317435/88507167-01650400-d006-11ea-9a17-be519e9ec363.png)
+
+### JAWABAN UJIAN TEKNOLOGI WEB LANJUT : 
 
 # Membuat Login Menggunakan Angular
 
