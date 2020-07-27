@@ -190,3 +190,80 @@ Buka file tambah-alamat.component.spec.ts lalu tambahkanlah code hingga menjadi 
 
 ![image](https://user-images.githubusercontent.com/62317435/88506092-5fdcb300-d003-11ea-8b03-aea990b439ab.png)
 
+
+### Memasang Rest-Api : 
+
+Setelah download file rest-api kemudian id ekstrak dan pindahkan ke dalam folder htdoc. Lalu buka file database.php dengan text editor. Dan isilah data seperti berikut ini : 
+
+[ catatan : sesuaikan dengan nama username database , password database, dan nama database contoh : Username = root, password =  , dan database = buku_alamat ]
+
+![image](https://user-images.githubusercontent.com/62317435/88506117-6f5bfc00-d003-11ea-82d6-cdf71913e895.png)
+
+Kemudian buka file Api.php yang berada di dalam folder controllers dan ubahlah data menjadi seperti berikut ini : 
+
+“ $data=$this->db->get(‘alamat’); ” alamat disini merupakan nama tabel dalam database buku_alamat. 
+
+![image](https://user-images.githubusercontent.com/62317435/88506136-784ccd80-d003-11ea-8df5-85d0aa2f9dfc.png)
+
+Buat file api.service.ts dan tambahkanlah code berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506125-7420b000-d003-11ea-8581-8c58d606fc6b.png)
+
+Buat file api.service.spec.ts dan tambahkanlah code hingga menjadi seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506144-7be05480-d003-11ea-8753-9ec0e73bb1f2.png)
+
+Kemudian kita mencoba melihat hasilnya dengan menggunakan perintah “ localhost:4200/buku-alamat “ hasilnya seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506152-81d63580-d003-11ea-9f73-a71c989bb8a5.png)
+
+Kemudian kita mencoba melakukan penambahan data atau create data caranya seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506152-81d63580-d003-11ea-9f73-a71c989bb8a5.png)
+
+![image](https://user-images.githubusercontent.com/62317435/88506158-8569bc80-d003-11ea-8e97-44a59a3991c3.png)
+
+![image](https://user-images.githubusercontent.com/62317435/88506163-88fd4380-d003-11ea-8702-d818a312c8e5.png)
+
+Kemudian kita mencoba melakukan pengeditan data atau update data caranya seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506176-8d296100-d003-11ea-926f-5ba64cc19718.png)
+
+![image](https://user-images.githubusercontent.com/62317435/88506183-90bce800-d003-11ea-8a8c-a4a79beb4463.png)
+
+Kemudian kita mencoba membaca detail data atau read data caranya seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506202-94e90580-d003-11ea-8a63-5bd8be739abc.png)
+
+![image](https://user-images.githubusercontent.com/62317435/88506207-97e3f600-d003-11ea-8070-a0e676bfe299.png)
+
+Lalu yang terakhir kita melakukan penghapusan data atau delete data seperti berikut ini :
+
+![image](https://user-images.githubusercontent.com/62317435/88506215-9b777d00-d003-11ea-8e09-eb29d6e1c5e6.png)
+
+![image](https://user-images.githubusercontent.com/62317435/88506224-9dd9d700-d003-11ea-9f2c-4a0028c514f8.png)
+
+Hasil setelah data dihapus : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506234-a16d5e00-d003-11ea-937d-3ebec800f428.png)
+
+
+### Mencoba masuk dari halaman Login ke halaman CRUD
+
+Sekarang kita mencoba untuk masuk dari login ke halaman CRUD dengan menggunakan username dan password yang sudah terdaftar tadi. Seperti berikut ini : 
+
+[ Untuk username = test dan password = 1234 ]
+
+![image](https://user-images.githubusercontent.com/62317435/88506240-a500e500-d003-11ea-9279-cb75de75bd1c.png)
+
+karena datanya benar maka secara otomatis akan masuk ke halaman CRUD Seperti berikut ini : 
+
+![image](https://user-images.githubusercontent.com/62317435/88506246-a7fbd580-d003-11ea-9c6d-311d9c33c375.png)
+
+Sekarang kita mencoba untuk masuk dari login ke halaman CRUD dengan menggunakan username yang sudah terdaftar dan password yang tidak terdaftar. Seperti berikut ini : 
+
+[ Untuk username = test dan password = 123456789 ]
+
+Karena untuk passwordnya salah maka akan tetap dihalaman login dan tidak berhasil masuk ke halaman CRUD.
+
+![image](https://user-images.githubusercontent.com/62317435/88506251-ab8f5c80-d003-11ea-95f8-0ffccea4e45e.png)
